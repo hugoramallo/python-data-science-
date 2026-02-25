@@ -1,0 +1,7 @@
+producto,categoría,ventas,precio_unitario,descuento,mes,stock,proveedor,ingresos
+Televisor,Electrónica,1000,500,50.0,Enero,50,Proveedor A,499950.0
+Teléfono,Electrónica,700,300,30.0,Febrero,100,Proveedor B,209970.0
+Sofá,Hogar,400,200,20.0,Enero,20,Proveedor C,79980.0
+Mesa,Hogar,150,100,,Febrero,30,Proveedor C,15000.0
+Lámpara,Decoración,50,25,5.0,Enero,15,Proveedor D,1245.0
+Computadora,Electrónica,1200,800,100.0,Marzo,10,Proveedor A,959900.0

@@ -1,0 +1,7 @@
+producto,categoría,ventas,precio_unitario,descuento,mes
+Televisor,Electrónica,1000,500,50.0,Enero
+Celular,Electrónica,700,300,30.0,Febrero
+Sofá,Hogar,400,200,20.0,Enero
+Mesa,Hogar,150,100,,Febrero
+Lámpara,Decoración,50,25,5.0,Enero
+Computadora,Electrónica,1200,800,100.0,Marzo
